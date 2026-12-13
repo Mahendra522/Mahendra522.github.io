@@ -1,0 +1,7 @@
+title: Mahendra's Data Blog
+email: piushmahajan@gmail.com
+description: Data Engineering, AWS, Data Science and Analytics
+theme: minima
+
+plugins:
+  - jekyll-feed
